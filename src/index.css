@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Times New Roman", Times, serif;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-comic: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-300 text-black font-serif;
+    background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+    background-repeat: repeat;
+  }
+
+  a {
+    @apply text-blue-800 underline hover:text-blue-600;
+  }
+
+  a:visited {
+    @apply text-purple-800;
+  }
+
+  h1, h2, h3 {
+    @apply font-bold text-center my-4;
+  }
+
+  h1 { @apply text-4xl text-blue-900; }
+  h2 { @apply text-2xl border-b-2 border-gray-500 pb-1; }
+}
+
+@layer components {
+  .retro-container {
+    @apply max-w-3xl mx-auto bg-gray-200 p-4 shadow-xl my-8;
+    border-width: 4px;
+    border-style: outset;
+    border-color: theme('colors.gray.400');
+  }
+
+  .retro-button {
+    @apply bg-gray-300 px-4 py-1 cursor-pointer inline-block text-sm font-sans;
+    border-width: 2px;
+    border-style: outset;
+    border-color: theme('colors.gray.100');
+  }
+
+  .retro-button:active {
+    border-style: inset;
+    @apply bg-gray-400;
+  }
+
+  .border-outset {
+    border-style: outset;
+  }
+
+  .border-inset {
+    border-style: inset;
+  }
+
+  .marquee {
+    @apply overflow-hidden whitespace-nowrap bg-blue-900 text-yellow-400 py-1 font-bold;
+  }
+
+  .marquee-content {
+    @apply inline-block;
+    animation: marquee 15s linear infinite;
+  }
+
+  .blink {
+    animation: blinker 1s linear infinite;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes blinker {
+  50% { opacity: 0; }
+}
