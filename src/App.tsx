@@ -11,7 +11,7 @@ export default function App() {
       {/* Marquee Header */}
       <div className="marquee mb-4">
         <div className="marquee-content">
-          !!! ДОБРО ПОЖАЛОВАТЬ НА МОЮ ДОМАШНЮЮ СТРАНИЦУ !!! ЛУЧШИЙ ПРОСМОТР В INTERNET EXPLORER 4.0 !!! 800x600 РАЗРЕШЕНИЕ !!!
+          !!! ДОБРО ПОЖАЛОВАТЬ НА ДОМАШНИЙ ПОРТАЛ !!!
         </div>
       </div>
 
@@ -23,25 +23,26 @@ export default function App() {
             className="mx-auto mb-4 border-2 border-gray-400"
             referrerPolicy="no-referrer"
           />
-          <h1>Мир Романа в Сети</h1>
+          <h1>Домашний портал в локальной сети</h1>
           <p className="font-comic text-red-600 font-bold italic">
-            <span className="blink">НОВОЕ!</span> Последнее обновление: 9 апреля 1996 г.
+            <span className="blink">!!!</span>
           </p>
         </header>
 
         {/* Anchor Menu */}
         <nav className="bg-gray-400 p-2 border-2 border-inset border-gray-500 mb-8 flex flex-wrap justify-center gap-4">
-          <a href="#about" className="retro-button">Обо мне</a>
-          <a href="#hobbies" className="retro-button">Хобби</a>
-          <a href="#links" className="retro-button">Ссылки</a>
+          <a href="#wifi" className="retro-button">WiFi</a>
+          <a href="#lans" className="retro-button">Ресурсы сети</a>
+         {/* <a href="#links" className="retro-button">Ссылки</a>
           <a href="#guestbook" className="retro-button">Гостевая книга</a>
           <a href="#contact" className="retro-button">Контакты</a>
-        </nav>
+         */}
+          </nav>
 
         <main className="space-y-12">
-          {/* Section: About */}
-          <section id="about">
-            <h2><Home className="inline mr-2" size={20} /> Обо мне</h2>
+          {/* Section: WiFi */}
+          <section id="wifi">
+            <h2><Home className="inline mr-2" size={20} /> WiFi</h2>
             <div className="flex flex-col md:flex-row gap-4 items-start">
               <img 
                 src="https://picsum.photos/seed/me/150/150" 
@@ -50,25 +51,25 @@ export default function App() {
                 referrerPolicy="no-referrer"
               />
               <p className="leading-relaxed">
-                Привет! Меня зовут Роман. Я студент и увлекаюсь компьютерами. 
-                Эта страница создана для того, чтобы поделиться моими мыслями и находками в этой новой штуке под названием "Всемирная Паутина". 
-                Я изучаю HTML и JavaScript, чтобы сделать интернет лучше!
-              </p>
+                WiFi точки и пароли
+                </p>
             </div>
           </section>
 
-          {/* Section: Hobbies */}
-          <section id="hobbies">
-            <h2><Star className="inline mr-2" size={20} /> Мои Хобби</h2>
+          {/* Section: LANS */}
+          <section id="lans">
+            <h2><Star className="inline mr-2" size={20} /> Ресурсы сети</h2>
             <ul className="list-disc list-inside space-y-2 ml-4">
-              <li>Сборка компьютеров на базе процессоров Pentium</li>
-              <li>Игра в DOOM и Quake по локальной сети</li>
-              <li>Коллекционирование вкладышей от жвачки Turbo</li>
-              <li>Программирование на Pascal и Basic</li>
+              <li>ресурс 1</li>
+              <li>ресурс 2</li>
+              <li>рнсурс 3</li>
+              <li>ресурс 4</li>
             </ul>
           </section>
-
+          
+          
           {/* Section: Links */}
+          {/*
           <section id="links">
             <h2><Info className="inline mr-2" size={20} /> Полезные Ссылки</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -86,8 +87,10 @@ export default function App() {
               </div>
             </div>
           </section>
-
+            
+          */}
           {/* Section: Guestbook */}
+          {/*
           <section id="guestbook">
             <h2><MessageSquare className="inline mr-2" size={20} /> Гостевая Книга</h2>
             <div className="bg-white p-4 border-2 border-inset border-gray-400 font-sans text-sm">
@@ -98,8 +101,10 @@ export default function App() {
               </div>
             </div>
           </section>
+           */}
 
           {/* Section: Contact */}
+          {/*
           <section id="contact">
             <h2><Mail className="inline mr-2" size={20} /> Контакты</h2>
             <p className="text-center">
@@ -113,8 +118,9 @@ export default function App() {
               />
             </div>
           </section>
-        </main>
-
+        */}
+          </main>
+          
         <footer className="mt-12 pt-8 border-t-4 border-double border-gray-400 text-center space-y-4">
           <div className="flex justify-center items-center gap-4">
             <Construction className="text-yellow-600" size={32} />
@@ -123,11 +129,11 @@ export default function App() {
           </div>
           
           <div className="inline-block bg-black text-green-500 font-mono px-4 py-1 border-2 border-gray-600">
-            Вы посетитель №: <span className="text-xl">000432</span>
+            Вы посетитель №: <span className="text-xl">000666</span>
           </div>
 
           <p className="text-xs text-gray-600">
-            &copy; 1996 Roman's Web Studio. Все права защищены. 
+            &copy; 2026 Roman's Web Studio. Все права защищены. 
             <br />
             Сделано с любовью в Блокноте.
           </p>
